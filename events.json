@@ -1,19 +1,5 @@
 [
   {
-    "name": "SEMICON Taiwan 國際半導體展",
-    "startDate": "2026-09-02",
-    "endDate": "2026-09-04",
-    "icon": "💡",
-    "url": "https://www.semicontaiwan.org/"
-  },
-  {
-    "name": "台北國際自動化工業大展",
-    "startDate": "2026-09-16",
-    "endDate": "2026-09-19",
-    "icon": "⚙️",
-    "url": "https://www.taiwanautomation.com.tw/"
-  },
-  {
     "name": "台灣國際電子製造設備展 (TAITRONICS)",
     "startDate": "2026-10-21",
     "endDate": "2026-10-23",
@@ -26,5 +12,12 @@
     "endDate": "2026-10-30",
     "icon": "🌱",
     "url": "https://www.energytaiwan.com.tw/"
+  },
+  {
+    "name": "台北國際烘焙暨設備展 / 台灣國際茶酒咖啡展",
+    "startDate": "2026-11-13",
+    "endDate": "2026-11-16",
+    "icon": "☕",
+    "url": "https://www.tchanet.org.tw/"
   }
 ]
